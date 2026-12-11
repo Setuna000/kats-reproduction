@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+
+# Build Outputs
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and Temporary Files
+*.log
+*.tmp
+samples/
+samples_small/
+.cache/
+/demo.ipynb
+examples/.cache/
+examples/sample_docs
+benchmark-small/
+baseline_small_test_paper/
+extraction result of test tasks of small benchmark/
+.cache*.zip
+draw.ipynb
+hit_rate_chart.png
+stat.ipynb
+requirements.txt
+Test Data Papers.zip
+Benchmark-47
+src/demo.ipynb
+Extra Files/
+src/cache-update-exp.zip
+.cache - BM large - SentenceBert

@@ -1,0 +1,72 @@
+{
+  "benchmark": "CS-TDS_M",
+  "tag": "CS-TDS_M",
+  "models": {
+    "extraction_model": "qwen-plus",
+    "qa_model": "qwen-plus",
+    "embedding_model": "text-embedding-v4",
+    "api_base": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  },
+  "download_stats": {
+    "total": 628,
+    "cached": 0,
+    "downloaded": 628,
+    "failed": 0
+  },
+  "efficiency": {
+    "offline_build_time_s": 2370.85,
+    "offline_build_time_h": 0.6586,
+    "storage_footprint_mb": 75.8,
+    "build_llm_usage": {
+      "calls": 4867,
+      "prompt_tokens": 21919913,
+      "completion_tokens": 254145,
+      "total_tokens": 22174058
+    },
+    "avg_search_latency_s": 0.214,
+    "avg_qa_latency_s": 23.679,
+    "qa_llm_usage_total": {
+      "calls": 47,
+      "prompt_tokens": 114440,
+      "completion_tokens": 43392,
+      "total_tokens": 157832
+    },
+    "avg_per_query_qa_tokens": 3358.1
+  },
+  "effectiveness": {
+    "searcher_only": {
+      "num_queries": 47,
+      "exact_match_top1": 0.4043,
+      "f1_top1": 0.4483,
+      "normalized_hit_rate": {
+        "@1": 0.4043,
+        "@3": 0.4681,
+        "@5": 0.4894,
+        "@10": 0.5532
+      },
+      "llm_judge_hit_rate": {
+        "@1": 0.4894,
+        "@3": 0.5957,
+        "@5": 0.617,
+        "@10": 0.7021
+      }
+    },
+    "kats_full_qa": {
+      "num_queries": 47,
+      "exact_match_top1": 0.3191,
+      "f1_top1": 0.3575,
+      "normalized_hit_rate": {
+        "@1": 0.3191,
+        "@3": 0.383,
+        "@5": 0.4468,
+        "@10": 0.4681
+      },
+      "llm_judge_hit_rate": {
+        "@1": 0.4468,
+        "@3": 0.5532,
+        "@5": 0.617,
+        "@10": 0.6596
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+
+# Raw paper PDFs & downloaded corpora
+*.pdf
+data/
+
+# Knowledge base & extraction caches
+.cache/
+.cache_*/
+
+# Smoke test outputs & verbose runtime logs
+outputs/*smoke*/
+outputs/*/run.log
+*.log
+*.tmp
+
+# Python build & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
